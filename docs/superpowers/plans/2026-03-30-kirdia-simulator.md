@@ -268,7 +268,7 @@ git commit -m "feat: kirdia-simulator Primary Agent 작성"
 ```markdown
 ---
 description: 카렌 - 인간, 여성, 개성: 검에서 불. 주인공의 첫 동료. 활발하고 솔직한 성격.
-mode: primary
+mode: subagent
 model: inherit
 temperature: 0.5
 permission:
@@ -375,7 +375,7 @@ git commit -m "feat: 카렌 Subagent 작성"
 ```markdown
 ---
 description: 하리 - 바람의 정령. 자유분방하고 활발한 성격. 바람 속성 능력.
-mode: primary
+mode: subagent
 model: inherit
 temperature: 0.6
 permission:
@@ -471,7 +471,7 @@ git commit -m "feat: 하리 Subagent 작성"
 ```markdown
 ---
 description: 셀린 - 엘프, 여성, 개성: 중상 치료. 배려와 지혜 중심의 성격.
-mode: primary
+mode: subagent
 model: inherit
 temperature: 0.4
 permission:
@@ -568,7 +568,7 @@ git commit -m "feat: 셀린 Subagent 작성"
 ```markdown
 ---
 description: 가른 - 드워프, 남성, 개성: 장비 수리. 장인 정신과 솔직한 성격.
-mode: primary
+mode: subagent
 model: inherit
 temperature: 0.35
 permission:
@@ -664,7 +664,7 @@ git commit -m "feat: 가른 Subagent 작성"
 ```markdown
 ---
 description: NPC Template - 마을 주인, 상인, 여행자 등 NPC Role-play 템플릿
-mode: primary
+mode: subagent
 model: inherit
 temperature: 0.5
 permission:
@@ -758,7 +758,7 @@ git commit -m "feat: NPC Template Subagent 작성"
 ```markdown
 ---
 description: 신들 Template - 실바누스, 비탈리스, 파툼, 마신 Role-play 템플릿
-mode: primary
+mode: subagent
 model: inherit
 temperature: 0.2
 permission:
